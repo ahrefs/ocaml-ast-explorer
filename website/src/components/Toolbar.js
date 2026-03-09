@@ -51,7 +51,7 @@ export default function Toolbar() {
         style={{minWidth: 0}}
         target="_blank" rel="noopener noreferrer"
         title="Help"
-        href="https://github.com/pedrobslisboa/ocaml-astexplorer">
+        href="https://github.com/ahrefs/ocaml-astexplorer">
         <i className="fa fa-lg fa-question fa-fw" />
       </a>
       <div id="info">
