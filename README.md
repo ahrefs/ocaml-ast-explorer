@@ -1,4 +1,4 @@
-## OCaOCaml AST explorer
+## OCaml AST explorer
 
 Forked from https://github.com/fkling/astexplorer.
 
